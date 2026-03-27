@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ahmed Ayman - AI Engineer & Full Stack Developer Portfolio. Building intelligent systems and modern web applications with MEAN stack, LLMs, and computer vision.">
+    <meta name="author" content="Ahmed Ayman">
+    <meta name="theme-color" content="#03030a">
+    <meta name="keywords"
+        content="Ahmed Ayman, AI Engineer, Full Stack Developer, MEAN Stack, Angular, Node.js, RAG Chatbot, Computer Vision, Portfolio">
+
+    <title>Ahmed Ayman | AI Engineer & Full Stack Developer</title>
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%233b82f6'/%3E%3Ctext x='50' y='70' text-anchor='middle' fill='white' font-size='50' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E">
+
+    <!-- Google Fonts with preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="./CSS/style.css">
+
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:title" content="Ahmed Ayman | AI Engineer & Full Stack Developer">
+    <meta property="og:description"
+        content="Portfolio of Ahmed Ayman - AI Engineer and Full Stack Developer specializing in MEAN stack, RAG chatbots, and computer vision. Ranked #1 in my department with GPA 3.8.">
+    <meta property="og:image" content="https://ahmedayman.com/Images/Ahmed_Ayman.png">
+    <meta property="og:url" content="https://ahmedayman.com">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ahmed Ayman Portfolio">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ahmed Ayman | AI Engineer & Full Stack Developer">
+    <meta name="twitter:description"
+        content="Portfolio of Ahmed Ayman - AI Engineer and Full Stack Developer. Building intelligent systems and modern web applications.">
+    <meta name="twitter:image" content="https://ahmedayman.com/Images/Ahmed_Ayman.png">
+    <meta name="twitter:site" content="@ahmedayman">
+    <meta name="twitter:creator" content="@ahmedayman">
+</head>
+
+<body>
+
+    <canvas id="particles-canvas"></canvas>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo" id="logoHome">Ahmed Ayman</div>
+    
+            <!-- Hamburger Menu Button -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+    
+            <!-- Desktop Nav Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#internships" class="nav-link">Internships</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#leadership" class="nav-link">Leadership</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu Overlay (Blur Effect) -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    
+    <!-- Mobile Menu (Premium Design) -->
+    <!-- Mobile Menu (Premium Design) -->
+    <div class="mobile-menu" id="mobileMenu">
+        <!-- Header: Logo on left, Close button on right -->
+        <div class="mobile-menu-header">
+            <div class="mobile-menu-logo">
+                <h3>Ahmed Ayman</h3>
+            </div>
+            <div class="mobile-menu-close" id="mobileMenuClose">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+        </div>
+    
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#internships" class="nav-link">Internships</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#leadership" class="nav-link">Leadership</a></li>
+            <li><a href="#contact" class="nav-link contact-btn-mobile">Contact</a></li>
+        </ul>
+    
+        <div class="mobile-social">
+            <a href="https://www.linkedin.com/in/ahmed-ayman-9881b02ba" target="_blank" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/ahmedayman66" target="_blank" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.instagram.com/ahmed_._aymann/?hl=en" target="_blank" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/ahmed.ayman.142241" target="_blank" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text fade-up">
+                    <div class="hero-badge"><i class="fa-solid fa-bolt"></i> AI Engineer · Full Stack</div>
+                    <h1>Ahmed <span class="gradient-text">Ayman</span></h1>
+                    <div class="rotating-roles" id="rotatingRoles"></div>
+                    <p>Building intelligent systems & modern web apps with MEAN stack, LLMs, and computer vision. Ranked
+                        #1 in my department (GPA 3.8).</p>
+                    <div class="btn-group">
+                        <a href="#projects" class="btn-glow btn-primary-glow">View Projects</a>
+                        <a href="#" id="cvDownloadBtn" class="btn-glow">Download CV</a>
+                    </div>
+                </div>
+                <div class="hero-img fade-up delay-2">
+                    <img src="./Images/Ahmed Ayman.png" loading="lazy" alt="Ahmed Ayman AI Engineer Portfolio Photo">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <h2 class="section-title fade-up"><span>About</span> Me</h2>
+                <div class="about-split">
+                    <div class="about-text-side fade-up">
+                        <div class="about-greeting">
+                            <span class="greeting-badge">✨ About Me</span>
+                        </div>
+                        <h3>Ahmed <span class="gradient-text">Ayman</span> Said</h3>
+
+                        <div class="badge-list">
+                            <span class="badge"><i class="fa-solid fa-trophy"></i> #1 Rank</span>
+                            <span class="badge"><i class="fa-solid fa-star"></i> GPA 3.8</span>
+                            <span class="badge"><i class="fa-solid fa-code"></i> 4+ Projects</span>
+                            <span class="badge"><i class="fa-solid fa-clock"></i> 210+ Hours</span>
+                            <span class="badge"><i class="fa-solid fa-award"></i> Ideal Student</span>
+                        </div>
+
+                        <div class="about-bio">
+                            <p>I'm a Computer Science & AI student ranked #1 in my department at Menoufia National
+                                University. I specialize in building intelligent systems and scalable web applications.
+                            </p>
+                            <p>My expertise spans AI/ML (RAG, LLMs, Computer Vision) and Full Stack Development (MEAN &
+                                MERN stacks). I believe in clean code, continuous learning, and creating impactful
+                                solutions.</p>
+                        </div>
+
+                        <div class="about-quote">
+                            <div class="quote-text">
+                                <span>Code is poetry, AI is the canvas. Every line I write is a brushstroke toward
+                                    innovation.</span>
+                            </div>
+                        </div>
+
+                        <div class="about-cta">
+                            <a href="#contact" class="btn-glow btn-primary-glow">Let's Connect <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                            <a href="#projects" class="btn-glow">View My Work <i
+                                    class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="about-stats-side fade-up delay-2">
+                        <div class="stats-card">
+                            <div class="stats-header">
+                                <span class="stats-title">Core Competencies</span>
+                                <span class="stats-subtitle">Skill proficiency</span>
+                            </div>
+                            <div class="stats-list">
+                                <div class="stat-item">
+                                    <div class="stat-info">
+                                        <span><i class="fa-solid fa-brain"></i> AI & Machine Learning</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="--target-width: 90%"></div>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-info">
+                                        <span><i class="fa-solid fa-code"></i> Frontend (Angular/React)</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="--target-width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-info">
+                                        <span><i class="fa-solid fa-server"></i> Backend (Node.js/Express)</span>
+                                        <span>80%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="--target-width: 80%"></div>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-info">
+                                        <span><i class="fa-solid fa-database"></i> Databases</span>
+                                        <span>72%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="--target-width: 72%"></div>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-info">
+                                        <span><i class="fa-solid fa-cloud"></i> DevOps & Tools</span>
+                                        <span>65%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="--target-width: 65%"></div>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-info">
+                                        <span><i class="fa-solid fa-users"></i> Leadership & Mentorship</span>
+                                        <span>95%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="--target-width: 95%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internships Section -->
+        <section id="internships">
+            <div class="container">
+                <h2 class="section-title fade-up"><span>Internships</span> & Certifications</h2>
+                <div class="internships-grid">
+                    <div class="internship-card fade-up">
+                        <div class="internship-icon-large"><i class="fa-brands fa-angular"></i></div>
+                        <div class="internship-content">
+                            <h3>MEAN Stack Developer</h3>
+                            <span class="date">NTI Menoufia | Jul 2025 – Sep 2025 | 210 Hours</span>
+                            <p>Built scalable full-stack web applications using MongoDB, Express.js, Angular, Node.js
+                                with secure REST APIs, JWT authentication, and responsive UI. Completed multiple
+                                capstone projects covering end-to-end development, database design, and freelance-ready
+                                workflows.</p>
+                            <div class="tech-tags">
+                                <span>Angular</span><span>Node.js</span><span>MongoDB</span><span>Express</span><span>JWT</span><span>REST
+                                    APIs</span>
+                            </div>
+                            <a href="https://drive.google.com/file/d/10Q3vdpX1h-wiH2m6VWtBCVcdLmZ2vxkn/view?usp=sharing"
+                                target="_blank" class="cert-btn"><i class="fa-solid fa-certificate"></i> View
+                                Certificate</a>
+                        </div>
+                    </div>
+                    <div class="internship-card fade-up delay-2">
+                        <div class="internship-icon-large"><i class="fa-brands fa-react"></i></div>
+                        <div class="internship-content">
+                            <h3>MERN Stack Developer</h3>
+                            <span class="date">ITI Menoufia | Aug 2025 – Present | Belt Program</span>
+                            <p>Advanced through competitive multi-phase program mastering client-side development
+                                (HTML5, CSS3, JavaScript, Bootstrap), React.js (component architecture, routing, state
+                                management). Building a comprehensive portfolio of real-world applications with focus on
+                                UI/UX design.</p>
+                            <div class="tech-tags">
+                                <span>React</span><span>JavaScript</span><span>Bootstrap</span><span>REST
+                                    APIs</span><span>State Management</span>
+                            </div>
+                            <a href="https://drive.google.com/file/d/1CJV346TCu-tCFk5fUkR5RFmkHQzi6lu3/view?usp=sharing"
+                                target="_blank" class="cert-btn"><i class="fa-solid fa-certificate"></i> View
+                                Certificate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <div class="container">
+                <h2 class="section-title fade-up"><span>Tech</span> Stack</h2>
+                <div class="skills-grid">
+                    <div class="skill-card fade-up">
+                        <div class="skill-card-inner">
+                            <div class="skill-card-front">
+                                <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                                <h3>AI & ML</h3>
+                                <p>LLMs, RAG, LangChain</p>
+                            </div>
+                            <div class="skill-card-back">
+                                <i class="fa-solid fa-robot"></i>
+                                <p>TensorFlow, PyTorch, OpenCV, Computer Vision</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card fade-up delay-1">
+                        <div class="skill-card-inner">
+                            <div class="skill-card-front">
+                                <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                                <h3>Frontend</h3>
+                                <p>Angular, React, TypeScript</p>
+                            </div>
+                            <div class="skill-card-back">
+                                <i class="fa-solid fa-window-maximize"></i>
+                                <p>Bootstrap, Tailwind, RxJS, Responsive Design</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card fade-up delay-2">
+                        <div class="skill-card-inner">
+                            <div class="skill-card-front">
+                                <div class="card-icon"><i class="fa-solid fa-server"></i></div>
+                                <h3>Backend</h3>
+                                <p>Node.js, Express.js, REST APIs</p>
+                            </div>
+                            <div class="skill-card-back">
+                                <i class="fa-solid fa-database"></i>
+                                <p>JWT, WebSockets, Authentication, Microservices</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card fade-up delay-3">
+                        <div class="skill-card-inner">
+                            <div class="skill-card-front">
+                                <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                                <h3>Databases</h3>
+                                <p>MongoDB, PostgreSQL</p>
+                            </div>
+                            <div class="skill-card-back">
+                                <i class="fa-solid fa-table"></i>
+                                <p>Mongoose, Prisma, SQL Optimization, Schema Design</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card fade-up delay-4">
+                        <div class="skill-card-inner">
+                            <div class="skill-card-front">
+                                <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+                                <h3>DevOps & Tools</h3>
+                                <p>Docker, Git, GitHub, Linux</p>
+                            </div>
+                            <div class="skill-card-back">
+                                <i class="fa-solid fa-terminal"></i>
+                                <p>AWS, Postman, CI/CD, Kubernetes</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card fade-up delay-5">
+                        <div class="skill-card-inner">
+                            <div class="skill-card-front">
+                                <div class="card-icon"><i class="fa-solid fa-users"></i></div>
+                                <h3>Soft Skills</h3>
+                                <p>Problem Solving, Leadership</p>
+                            </div>
+                            <div class="skill-card-back">
+                                <i class="fa-solid fa-comments"></i>
+                                <p>Agile, Communication, Team Management, Public Speaking</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <div class="projects-header">
+                    <h2 class="section-title fade-up"><span>Featured</span> Projects</h2>
+                    <p class="projects-subtitle fade-up delay-1">Some of my recent work and side projects</p>
+                </div>
+
+                <div class="timeline-wrapper">
+                    <div class="timeline-line left-line"></div>
+                    <div class="timeline-line right-line"></div>
+
+                    <div class="projects-grid">
+                        <div class="timeline-item left-item fade-up">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="project-card">
+                                    <div class="project-img">
+                                        <img src="./Images/University RAG Chatbot.avif" alt="University RAG Chatbot"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="project-content">
+                                        <div class="project-category">🤖 AI · RAG</div>
+                                        <h3>University RAG Chatbot</h3>
+                                        <p>Reduced student query response time by 70% using LangChain + OpenAI + Flask.
+                                        </p>
+                                        <div class="tech-tags">
+                                            <span>LangChain</span><span>Flask</span><span>LLMs</span><span>OpenAI</span>
+                                        </div>
+                                        <div class="project-links" style="display: none;">
+                                            <a href="#" class="project-link">GitHub <i
+                                                    class="fa-solid fa-arrow-right"></i></a>
+                                            <a href="#" class="project-link">Live Demo <i
+                                                    class="fa-solid fa-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item right-item fade-up delay-2">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="project-card">
+                                    <div class="project-img">
+                                        <img src="./Images/Brain Tumor Detection.webp" alt="Brain Tumor Detection"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="project-content">
+                                        <div class="project-category">🧠 Computer Vision</div>
+                                        <h3>Brain Tumor Detection</h3>
+                                        <p>CNN model >90% accuracy on MRI scans, preprocessing with OpenCV for improved
+                                            image quality.</p>
+                                        <div class="tech-tags">
+                                            <span>CNN</span><span>OpenCV</span><span>TensorFlow</span><span>Keras</span>
+                                        </div>
+                                        <div class="project-links" style="display: none;">
+                                            <a href="#" class="project-link">GitHub <i
+                                                    class="fa-solid fa-arrow-right"></i></a>
+                                            <a href="#" class="project-link">Live Demo <i
+                                                    class="fa-solid fa-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item left-item fade-up delay-1">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="project-card">
+                                    <div class="project-img">
+                                        <img src="./Images/E‑Commerce.avif" alt="NTTI E-Commerce"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="project-content">
+                                        <div class="project-category">🛒 E‑commerce</div>
+                                        <h3>NTI E‑Commerce</h3>
+                                        <p>Full MEAN stack with JWT auth, cart management, optimized queries (30%
+                                            faster).</p>
+                                        <div class="tech-tags">
+                                            <span>Angular</span><span>Node.js</span><span>MongoDB</span><span>Express</span><span>JWT</span>
+                                        </div>
+                                        <div class="project-links" style="display: none;">
+                                            <a href="#" class="project-link">GitHub <i
+                                                    class="fa-solid fa-arrow-right"></i></a>
+                                            <a href="#" class="project-link">Live Demo <i
+                                                    class="fa-solid fa-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item right-item fade-up delay-3">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="project-card">
+                                    <div class="project-img">
+                                        <img src="./Images/Restaurant App.avif" alt="ITI Restaurant App"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="project-content">
+                                        <div class="project-category">🍽️ Restaurant</div>
+                                        <h3>ITI Restaurant App</h3>
+                                        <p>React + Bootstrap with lazy loading, dynamic menu display, online
+                                            reservations.</p>
+                                        <div class="tech-tags">
+                                            <span>React</span><span>Bootstrap</span><span>Axios</span><span>Lazy
+                                                Loading</span>
+                                        </div>
+                                        <div class="project-links" style="display: none;">
+                                            <a href="#" class="project-link">GitHub <i
+                                                    class="fa-solid fa-arrow-right"></i></a>
+                                            <a href="#" class="project-link">Live Demo <i
+                                                    class="fa-solid fa-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership Section -->
+        <section id="leadership">
+            <div class="container">
+                <h2 class="section-title fade-up"><span>Leadership</span> & Activities</h2>
+                <div class="leadership-wrapper">
+                    <div class="leadership-grid">
+                        <div class="leadership-card fade-up">
+                            <div class="leadership-icon"><i class="fa-solid fa-landmark"></i></div>
+                            <h3>Vice President of Student Union</h3>
+                            <span class="leadership-date">2024 – Present</span>
+                            <p>Vice President of the Student Union at Menoufia National University. Leading student
+                                initiatives,
+                                organizing university events, and representing student voices in university
+                                administration.
+                            </p>
+                        </div>
+                        <div class="leadership-card fade-up delay-2">
+                            <div class="leadership-icon"><i class="fa-solid fa-trophy"></i></div>
+                            <h3>Ideal Student Award</h3>
+                            <span class="leadership-date">2024 – 2025</span>
+                            <p>Awarded as the Ideal Student at Menoufia National University, recognizing outstanding
+                                academic
+                                performance, leadership skills, and contributions to university life.</p>
+                        </div>
+                        <div class="leadership-card fade-up delay-1">
+                            <div class="leadership-icon"><i class="fa-solid fa-people-arrows"></i></div>
+                            <h3>Head of HR - Enactus MNU</h3>
+                            <span class="leadership-date">2025 – 2026</span>
+                            <p>Leading the Human Resources team at Enactus Menoufia National University, managing
+                                recruitment,
+                                team development, and organizational culture for social impact projects.</p>
+                        </div>
+                        <div class="leadership-card fade-up delay-3">
+                            <div class="leadership-icon"><i class="fa-solid fa-handshake"></i></div>
+                            <h3>Founder & Community Leader</h3>
+                            <span class="leadership-date">2023 – 2024</span>
+                            <p>Founder of "MNU Helpers" community at the Faculty of Computer Science, helping students
+                                understand course materials, organizing study groups, and fostering peer-to-peer
+                                learning
+                                among
+                                350+ students.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <h2 class="section-title fade-up"><span>Get In</span> Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-info-side fade-up">
+                        <h3 style="margin-bottom: 1rem;">Contact Information</h3>
+                        <p style="color:#94a3b8; margin-bottom: 1.5rem;">Feel free to reach out for opportunities or
+                            just a friendly chat.</p>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Menoufia, Egypt</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:ahmed.aymann.said@gmail.com"
+                                    style="color:white; text-decoration:none;">ahmed.aymann.said@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+201271317079" style="color:white; text-decoration:none;">+20 127 131
+                                    7079</a>
+                            </div>
+                        </div>
+                        <div class="social-icons">
+                            <a href="https://www.linkedin.com/in/ahmed-ayman-9881b02ba" class="social-link"
+                                target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
+                                    class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://github.com/ahmedayman66" class="social-link" target="_blank"
+                                rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.instagram.com/ahmed_._aymann/?hl=en" target="_blank"
+                                class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/ahmed.ayman.142241" target="_blank" class="social-link"
+                                aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form-side fade-up delay-2">
+                        <h3 style="margin-bottom: 1rem;">Send Me a Message</h3>
+                        <form id="contactForm" action="https://formspree.io/f/maqlybkq" method="POST">
+                            <div id="formStatus" class="form-status"></div>
+
+                            <div class="form-group">
+                                <input type="text" id="name" name="full_name" placeholder="Your Name" autocomplete="off"
+                                    readonly onfocus="this.removeAttribute('readonly')" required>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="email" name="email_address" placeholder="Your Email"
+                                    autocomplete="off" readonly onfocus="this.removeAttribute('readonly')" required>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="subject" name="message_subject" placeholder="Subject"
+                                    autocomplete="off" readonly onfocus="this.removeAttribute('readonly')" required>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea id="message" name="message_content" rows="4" placeholder="Your Message"
+                                    autocomplete="off" readonly onfocus="this.removeAttribute('readonly')"
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" class="submit-btn">Send Message <i
+                                    class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2026 Ahmed Ayman — AI Engineer | Full Stack Developer</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTopBtn" class="scroll-top-btn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="./JS/script.js"></script>
+</body>
+
+</html>
